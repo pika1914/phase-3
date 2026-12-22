@@ -7,7 +7,8 @@
 ## Overview
 Fine-tuned Qwen3-1.7B on PC hardware QA using LoRA and QLoRA, then deployed
 locally as a merged GGUF model on an NVIDIA RTX 3060 (12 GB).
-
+## 🎥 Project Video
+[Watch the demo video](https://youtu.be/2KCpt9uXk2M)
 ## Results (Scoreboard)
 
 | Mode | QA Accuracy % | Refusal % | Peak GPU Memory | Training Time | Artifact Size |
